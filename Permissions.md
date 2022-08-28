@@ -48,10 +48,11 @@ Permission Flag | Purpose of the permission
 Nano.Sudo | Allows 'forcing' the server to do the commands.
 Nano.NoDebounce | Allows sending the same command multiple times by spamming the send button.
 Nano.GameSettings | Allows editing the game's Nano settings.
-Nano.GameSettings.Permissions* | Allows editing the permissions of the administrators in-game. **PLANNED**
-Nano.IgnoreImmunity* | Allows the staff members to ignore others' immunity levels. **REMOVED**
+Nano.GameSettings.Permissions * | Allows editing the permissions of the administrators in-game. **PLANNED**
+Nano.IgnoreImmunity * | Allows the staff members to ignore others' immunity levels. **REMOVED**
 Nano.Logs.Chat | Allows seeing the chat logs.
 Nano.Logs.Errors | Allows seeing the logged errors.
-Nano.Logs.Commands* | Allows seeing the command logs. **PLANNED**
+Nano.Logs.Commands * | Allows seeing the command logs. **PLANNED**
 Chat | *N/A* - Made only to check if the player can use Nano using Chat. Will always return true regardless of true permission if the '*' flag is present.
 UI | *N/A* - Made only to check if the player can use Nano using the Panel. Will always return true regardless of true permission if the '*' flag is present.
+Nil / None * | Always returns true. **PLANNED**
