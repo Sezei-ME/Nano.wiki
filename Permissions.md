@@ -47,13 +47,12 @@ Permission Flag | Purpose of the permission
 --- | ---
 Nano.Sudo | Allows 'forcing' the server to do the commands.
 Nano.NoDebounce | Allows sending the same command multiple times by spamming the send button.
-Nano.GameSettings | Allows editing the game's Nano settings. *MUST BE ACTIVE FOR OTHER PERMISSIONS*
-~~Nano.GameSettings.Permissions~~ | Allows editing the permissions of the administrators in-game. **REPLACED WITH .PLAYERS**
+Nano.GameSettings | ~~Allows editing the game's Nano settings.~~<br/>**TO BE REPLACED IN BETA 4:** Allows opening the Game Settings panel to edit stuff the admin has access to.<br/>*View permissions below.*
 Nano.GameSettings.Players * | Allows editing the permissions of the administrators in-game. **PLANNED**
 Nano.GameSettings.EditSelf * | Allows self-editing of Nano permissions. **PLANNED**
 Nano.GameSettings.General * | Allows editing of general settings. **PLANNED**
 Nano.GameSettings.Mods * | Allows editing of mod settings. **PLANNED**
-Nano.IgnoreImmunity * | Allows the staff members to ignore others' immunity levels. **REMOVED**
+~~Nano.IgnoreImmunity~~ | Allows the staff members to ignore others' immunity levels. **SCRAPPED**
 Nano.Logs.Chat | Allows seeing the chat logs.
 Nano.Logs.Errors | Allows seeing the logged errors.
 Nano.Logs.Commands * | Allows seeing the command logs. **PLANNED**
